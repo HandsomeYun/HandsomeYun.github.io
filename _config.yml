@@ -8,7 +8,7 @@ middle_name:
 last_name: Zhang
 email: yun666@cs.ucla.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Yun Zhang is a Computer Vision researcher at UCLA's Mobility Lab, working on autonomous driving and intelligent perception systems.
+  Yun Zhang is a CS PhD student at UCLA's Mobility Lab, researching robust embodied intelligence.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
