@@ -53,7 +53,7 @@
     },
     {
       "name": "MIC-BEV: Multi-Infrastructure Camera Bird's-Eye-View Transformer with Relation-Aware Fusion for 3D Object Detection",
-      "publisher": "Under Review, Best Paper Award for DriveX Workshop at ICCV 2025",
+      "publisher": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2026; Best Paper Award for DriveX Workshop at ICCV 2025",
       "releaseDate": "2025-09-01",
       "url": "https://ucla-mobility.github.io/TIC-VLA/"
     },
