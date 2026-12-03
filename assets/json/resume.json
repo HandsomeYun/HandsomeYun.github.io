@@ -55,13 +55,13 @@
       "name": "MIC-BEV: Multi-Infrastructure Camera Bird's-Eye-View Transformer with Relation-Aware Fusion for 3D Object Detection",
       "publisher": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
       "releaseDate": "2025-09-01",
-      "url": "https://ucla-mobility.github.io/TIC-VLA/"
+      "url": "https://arxiv.org/abs/2510.24688"
     },
     {
       "name": "TIC-VLA: A Think-in-Control Vision-Language-Action Model for Robot Navigation in Dynamic Environments",
       "publisher": "International Conference on Machine Learning (ICML)",
       "releaseDate": "2026-03-09",
-      "url": "https://arxiv.org/abs/2602.02459"
+      "url": "https://ucla-mobility.github.io/TIC-VLA/"
     }
   ],
   "research": [
@@ -71,7 +71,6 @@
       "url": "https://mobility-lab.seas.ucla.edu/",
       "startDate": "2023-02-01",
       "endDate": "2025-09-01",
-      "summary": "Contributed to multi-agent perception, sensor fusion, and infrastructure-aware autonomous driving, co-authoring five papers on multi-modal sensor placement (InSPE), misalignment adaptation in cooperative perception (AgentAlign), class-aware map construction (RelMap), spatio-temporal fusion for V2X perception (V2XPnP), and real-world cooperative perception datasets (V2X-ReaLO).",
       "highlights": ["Participating in the U.S. DOT Intersection Safety Challenge and won $750,000"]
     },
     {
@@ -80,7 +79,6 @@
       "url": "https://www.vwaniroychowdhury.com/",
       "startDate": "2023-01-01",
       "endDate": "2024-12-01",
-      "summary": "Contributed to the implementation and deep learning models of Hilbert (HIL) detector of PyHFO, a multi-window desktop application providing time-efficient HFO detection algorithms for artifact and HFO with spike classification",
       "highlights": ["Reduced the detection run-time by 50 times compared to state-of-the-art with comparative study to ensure correctness."]
     },
     {
@@ -89,7 +87,6 @@
       "url": "https://gradsch.hku.hk/news_and_events/news_and_future_events/summer-research-programme-2024",
       "startDate": "2024-05-01",
       "endDate": "2024-08-20",
-      "summary": "Leveraged Large Language Models (MiniGPT-4) for multi-modality brain tumor segmentation, integrating four distinct MRI modalities (T1c, T1w, T2c, and FLAIR) onto a common space to enhance segmentation accuracy.",
       "highlights": ["Awarded Best Presenter and received a PhD offer with a Presidential Scholarship."]
     }
   ]
